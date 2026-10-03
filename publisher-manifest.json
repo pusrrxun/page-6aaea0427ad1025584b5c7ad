@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "ff97e8d62873e71b6251a684",
+  "owner": "pusrrxun",
+  "repo": "page-6aaea0427ad1025584b5c7ad",
+  "title": "赔本机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6aaea0427ad1025584b5c7ad",
+      "a": "赔本机场",
+      "b": "",
+      "entity": "赔本机场",
+      "brand": "赔本机场",
+      "separator": "",
+      "path": "index.html",
+      "hash": "1b0a508c8c286a78e05f598884663076b9eaca31dbe315deed43237e6808eab6",
+      "content": {
+        "keyword1": "赔本机场",
+        "keyword2": "",
+        "primary_entity": "赔本机场",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "赔本机场是专业的网络加速服务平台，提供多种VPN套餐与机场订阅，支持全球节点、流媒体解锁及游戏优化。访问官网下载多平台客户端，轻松完成配置，享受高速稳定连接。",
+          "AI_DESCRIPTION": "赔本机场是专业的网络加速服务平台，提供多种VPN套餐与机场订阅，支持全球节点、流媒体解锁及游戏优化。访问官网下载多平台客户端，轻松完成配置，享受高速稳定连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;font-size:16px;line-height:1.65;color:#1f2937;background:#f3f4f6;overflow-x:hidden}header{background:#4c1d95;color:#f5f3ff;padding:0.75rem 1rem}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0.35rem}nav a{color:#e9d5ff;text-decoration:none;padding:0.35rem 0.6rem;font-size:0.95rem}main{max-width:920px;margin:0 auto;padding:0.8rem 1rem 2rem}h1{font-size:1.75rem;color:#5b21b6;text-align:center;margin:1.1rem 0 0.8rem}h2{font-size:1.35rem;color:#6d28d9;margin:1.6rem 0 0.7rem;padding-bottom:0.25rem;border-bottom:2px solid #c4b5fd}h3{font-size:1.12rem;color:#7c3aed;margin:0.9rem 0 0.4rem}p{margin-bottom:0.75rem}ul{margin:0.4rem 0 0.8rem 1.25rem}a{color:#6d28d9}header a:hover,footer a:hover{text-decoration:underline}.content-row{display:flex;flex-direction:row;gap:1.2rem;margin:1.4rem 0;align-items:stretch}.content-row.reverse{flex-direction:row-reverse}.content-row>div{flex:1;min-width:0;background:#fff;padding:1.1rem;border-radius:8px;box-shadow:0 1px 4px rgba(15,23,42,0.06)}.plans{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0}.plan-card{flex:1 1 240px;background:#fff;padding:1rem;border-radius:8px;border:1px solid #e5e7eb}.featured-plan{background:#faf5ff;border:2px solid #7c3aed}.price{font-size:1.25rem;font-weight:700;color:#5b21b6;margin:0.3rem 0}.note{font-size:0.9rem;color:#4b5563}.purple-box{background:#ede9fe;border-left:4px solid #7c3aed;padding:0.9rem 1rem;margin:0.8rem 0;border-radius:0 6px 6px 0}details{background:#fff;margin:0.55rem 0;padding:0.75rem 1rem;border-radius:6px;border:1px solid #e5e7eb}summary{font-weight:600;color:#5b21b6}footer{background:#4c1d95;color:#ede9fe;padding:1.2rem 1rem;font-size:0.92rem;margin-top:1.5rem}.footer-inner{max-width:920px;margin:0 auto}.ads,.friends{background:#fff;color:#1f2937;padding:1rem;border-radius:8px;margin:0.8rem 0}.friends a{margin-right:0.8rem}@media (max-width:640px){.content-row,.content-row.reverse{flex-direction:column}h1{font-size:1.5rem}nav a{font-size:0.88rem}}</style><header><nav><a href=\"#intro\">品牌简介</a><a href=\"#plans\">套餐方案</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">配置流程</a><a href=\"#download\">客户端下载</a><a href=\"#faq\">常见问题</a></nav></header><main><h1>赔本机场</h1><section id=\"intro\"><h2>品牌简介</h2><p>赔本机场是面向个人与团队用户的官方网络加速与机场订阅服务。我们以透明套餐、稳定节点和清晰的配置流程，帮助用户完成VPN梯子接入，实现跨境访问、流媒体播放与游戏加速。本站为赔本机场官方网站，提供正版客户端说明与订阅使用指引，避免非官方渠道带来的安全隐患。</p><p>服务侧重点在于可用性和性价比：基础线路满足日常浏览，旗舰与团队方案提供更高流量、更多同时在线设备以及 IPLC 专线优化。节点覆盖东亚、北美与部分欧洲机房，日常延迟表现适合视频会议、资料检索和在线娱乐。</p></section><div class=\"content-row\"><div><h2 id=\"plans\">套餐方案</h2><p>赔本机场提供三档可按月或按年开通的机场订阅。年付可锁定更优单价。所有套餐均可在官方网站完成开通后立即获取订阅链接，导入主流客户端即可使用。</p><p>选择时请对照设备数量、月流量与是否需要原生流媒体或游戏专线。团队场景建议直接使用团队版，便于统一路由策略。</p></div><div class=\"purple-box\"><h3>官方身份说明</h3><p>请通过赔本机场官网获取套餐与客户端指引。订阅链接仅限本人或授权设备使用，请妥善保管。节点与客户端更新会在官网同步说明，无需第三方插件。</p></div></div><div class=\"plans\"><article class=\"plan-card\"><h3>基础版</h3><p class=\"price\">¥15/月</p><p class=\"note\">按年付仅需 ¥150/年</p><ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"plan-card featured-plan\"><h3>旗舰版</h3><p class=\"price\">¥35/月</p><p class=\"note\">按年付仅需 ¥350/年</p><ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"plan-card\"><h3>团队版</h3><p class=\"price\">¥85/月</p><p class=\"note\">按年付仅需 ¥850/年</p><ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></div><section id=\"scenes\"><h2>使用场景</h2><div class=\"content-row reverse\"><div><h3>影音与资讯</h3><p>旗舰版强调全节点原生流媒体解锁，适合长期观看海外剧集、直播与音乐服务。普通浏览与资料查阅使用基础线路即可，高峰时段可切换邻近区域节点降低卡顿。</p><h3>游戏与实时应用</h3><p>需要更低丢包与稳定RTT时，优先选择带 IPLC 说明的线路。团队版高带宽节点适合开黑、语音与远程桌面同时在线。</p></div><div><h3>办公与协作</h3><p>远程会议、代码仓库与云盘同步对稳定性要求高。建议固定一个延迟较低的节点，并在客户端开启系统代理或TUN，减少应用逐个配置的成本。</p><h3>多设备家庭或小团队</h3><p>基础版适合少量设备轮换；五台以上或需要统一分流规则时，直接使用团队版并做定制路由，避免互相挤占会话。</p></div></div></section><section id=\"guide\"><h2>配置流程与操作说明</h2><p>赔本机场把上手路径压缩为订阅、安装、导入、选点和检测五步。按下列顺序操作，一般可在数分钟内完成首次连接。</p><div class=\"content-row\"><div><h3>第一步：获取机场订阅</h3><p>在官网选定基础版、旗舰版或团队版并完成支付。系统会生成专属订阅地址。请复制完整链接，不要在聊天工具中反复转发以免失效。</p><h3>第二步：安装客户端</h3><p>Windows 与 macOS 可使用 Clash 系图形客户端；Android 常用 Clash Meta 或 v2rayNG；iOS 使用支持订阅的商店应用。安装来源请以官网客户端下载说明为准。</p><h3>第三步：导入并更新</h3><p>打开客户端的订阅或配置页面，选择从剪贴板导入。保存后执行更新，确认节点列表出现香港、日本、新加坡、美国等地区分组。</p></div><div><h3>第四步：按场景选择节点</h3><p>日常网页可选普通线路；流媒体选择标注解锁的节点；对延迟敏感的游戏与语音走 IPLC 或游戏优化组。同一时刻尽量只让套餐允许的设备数量在线。</p><h3>第五步：连通性检测与排障</h3><p>连接后访问常用站点或进行短时测速。若某一节点超时，切换同区域备用线路。持续异常时核对本地时间、关闭冲突代理，再通过优先工单渠道说明套餐与客户端版本。</p><div class=\"purple-box\"><p>配置要点：保持客户端与核心内核为较新稳定版；订阅更新频率不要过密；公司网络若拦截 UDP，可改用兼容 TCP 的入口。</p></div></div></div></section><section id=\"download\"><h2>官方客户端下载与平台支持</h2><p>赔本机场官方网站集中说明各系统推荐客户端，避免来路不明的安装包。下载后仅导入本站订阅，无需额外破解或第三方规则包即可使用基础加速能力。</p><div class=\"content-row reverse\"><div><h3>桌面端</h3><p>Windows 推荐 Clash 图形前端，开启系统代理后浏览器与多数应用可直接走节点。macOS 同样可使用 Clash 系或兼容 Surge 规则的工具。Linux 用户可选用命令行或托盘版，导入相同订阅。</p><h3>移动端</h3><p>Android 安装后授予VPN权限，选择规则或全局模式。iOS 需使用支持订阅导入的应用，按官网图文步骤填写链接。平板与手机共用同一套餐设备额度。</p></div><div><h3>下载与更新建议</h3><p>请始终通过赔本机场官网公布的渠道获取安装说明。版本更新后重新导入或更新订阅即可继承节点。不要在公共电脑长期保存订阅二维码或明文链接。</p><p>若企业需要统一分发，团队版可配合定制路由，把办公应用与娱乐流量分开，减少策略冲突。</p></div></div></section><section id=\"faq\"><h2>常见问题</h2><details><summary>如何从赔本机场官网开通并开始使用？</summary><p>选择对应套餐完成支付后，在用户中心复制订阅地址，安装官方推荐客户端并导入。更新节点列表后挑选线路连接即可。年付用户与月付用户流程相同，仅计费周期不同。</p></details><details><summary>各套餐流量与设备数如何理解？</summary><p>基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。同时在线超出额度时可能出现限速或掉线，建议按实际终端数量选择。</p></details><details><summary>流媒体解锁和游戏加速有什么区别？</summary><p>流媒体依赖住宅或原生解锁线路，旗舰版强调全节点原生能力。游戏更看重 IPLC 与低丢包，旗舰版与团队版对此有专门优化。看视频与打游戏可分属不同节点组，不必始终使用同一入口。</p></details><details><summary>客户端下载后提示无法更新订阅怎么办？</summary><p>检查系统时间是否准确，确认链接完整且未被截断。尝试更换网络后再次更新。若仍失败，在官网核对套餐状态是否在有效期内，再提交工单并注明客户端名称与系统版本。</p></details><details><summary>为什么强调必须在官网下载与认准官方网站？</summary><p>只有赔本机场官方网站提供与当前节点协议匹配的说明和安全获取方式。非官方镜像可能夹带篡改核心或窃取订阅。收藏 canonical 地址，避免搜索结果中的仿冒页。</p></details><details><summary>团队是否可以做分流和定制路由？</summary><p>团队版支持企业定制路由与VIP高带宽节点，可由专属客户经理协助规划办公与娱乐分流。个人旗舰版以标准规则为主，一般足够家庭多设备使用。</p></details></section><section><h2>节点与访问体验</h2><p>赔本机场日常提供多区域接入，东亚节点适合内容站与会议，跨太平洋线路用于北美业务。我们持续调整入口带宽，避免单一机房拥塞。实际速度受本地宽带与运营商策略影响，首次使用建议在不同时段各测一条线路。</p><p>官方网站会同步维护窗口与客户端适配说明。遇到区域性波动时，优先切换备用分组而不是反复重装软件。</p></section><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main><footer><div class=\"footer-inner\"><p>赔本机场官方网站 · 机场订阅与VPN梯子客户端下载说明</p><div class=\"ads\"><h2>合作与广告位</h2><p>企业带宽与安全办公方案合作咨询请通过官网公示渠道联系。本栏仅展示文字合作信息，不跳转站外程序。</p></div><div class=\"friends\"><h3>友情链接</h3><p><a href=\"#guide\">配置流程</a><a href=\"#download\">客户端下载</a><a href=\"#plans\">套餐说明</a><a href=\"#faq\">帮助中心</a><a href=\"#\">站点地图入口</a></p></div><p>版权所有 © 赔本机场 · <a href=\"#\">https://www.peibenjichang.com/</a></p></div></footer>",
+          "hash": "3876997fa6a0608d59b76fc9e1ce32b69b20e73f66f2177d3864dd43dd9f84e3",
+          "seo": {
+            "title": "赔本机场官网 | 高速稳定VPN梯子与机场订阅，官方客户端下载",
+            "keywords": "赔本机场,赔本机场官网,VPN梯子,网络加速器,机场订阅,客户端下载,Clash下载,流媒体解锁,游戏加速,官方网站",
+            "description": "赔本机场是专业的网络加速服务平台，提供多种VPN套餐与机场订阅，支持全球节点、流媒体解锁及游戏优化。访问官网下载多平台客户端，轻松完成配置，享受高速稳定连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "niakc.cn",
+    "host": "p-66646716f5.niakc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [
+    {
+      "host": "niakc.cn",
+      "url": "https://niakc.cn/",
+      "label": "SPcloud",
+      "apex": "niakc.cn",
+      "kind": null,
+      "identity": "neejxxpus/page-2229ab1c928ad1be22c2e9c7"
+    },
+    {
+      "host": "anlbqgq.cn",
+      "url": "https://anlbqgq.cn/",
+      "label": "赔本机场",
+      "apex": "anlbqgq.cn",
+      "kind": null,
+      "identity": "bjaxeu/page-22f81a34e7d836d84a813386"
+    },
+    {
+      "host": "anmuxkz.cn",
+      "url": "https://anmuxkz.cn/",
+      "label": "赔本机场",
+      "apex": "anmuxkz.cn",
+      "kind": null,
+      "identity": "fmkpps/page-c337e41e29865a4b443fa9db"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "c7027613bdc0ac92f9ff3b59c17bb47b59a4cd388fda263fe2dd2f0bf242f5ee",
+    "sitemap.xml": "c1c4e6fa616f6ca39b30b01efb792fca0d4cbd35a8842c2cad413f060862b27a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3128ce694f2d71afacb89b4ccad6d3e71b794c7a01db8c8a600e6bedece21d7b",
+    "robots.txt": "aabe8b35fed1d4e6aca95f03d76c118f0cf898870eb7184abf2f0df7a45e9acc",
+    "a13bf71c9c61a337d97b89558a000ac8.txt": "df28452ce471f33628f540db65466718824d51bfca4b2cfd4f9cb83c23018ed9"
+  },
+  "revision": "d574c307261ecd088fd168493bf4da4b32d907b33d00d33493f414f45f3efcb8"
+}

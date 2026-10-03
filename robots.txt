@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-66646716f5.niakc.cn/sitemap.xml
